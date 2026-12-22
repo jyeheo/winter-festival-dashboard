@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300">
+  <!-- 무광 흰 종이 결: 색 없는 회색 결만 아주 옅게(베이지 기운 없음) -->
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" stitchTiles="stitch"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 .4  0 0 0 0 .4  0 0 0 0 .4  0 0 0 1 0"/>
+    <feComponentTransfer><feFuncA type="table" tableValues="0 .10"/></feComponentTransfer>
+  </filter>
+  <filter id="fiber" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".008 .09" numOctaves="3" seed="3" stitchTiles="stitch"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 .45  0 0 0 0 .45  0 0 0 0 .45  0 0 0 1 0"/>
+    <feComponentTransfer><feFuncA type="table" tableValues="0 0 .06"/></feComponentTransfer>
+  </filter>
+  <rect width="300" height="300" filter="url(#fiber)"/>
+  <rect width="300" height="300" filter="url(#grain)"/>
+</svg>

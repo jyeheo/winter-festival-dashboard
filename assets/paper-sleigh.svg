@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 204 68" role="img" aria-label="종이 공예 산타 썰매와 루돌프">
+  <!-- 종이를 여러 겹 오려 붙인 느낌: 겹마다 짧고 부드러운 그림자 -->
+  <defs>
+    <filter id="paper" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="1.3" stdDeviation=".9" flood-color="#2c4a42" flood-opacity=".3"/>
+    </filter>
+  </defs>
+
+  <!-- 썰매 뒤 선물 상자 -->
+  <g filter="url(#paper)">
+    <rect x="31" y="21" width="15" height="17" rx="1.5" fill="#c23b3f"/>
+    <path d="M38.5 21 V38 M31 28 H46" stroke="#e8b030" stroke-width="2.2"/>
+    <path d="M38.5 21 q-5 -6 -6 -1 q2 2 6 1 q5 -6 6 -1 q-2 2 -6 1z" fill="#e8b030"/>
+    <rect x="43" y="27" width="13" height="12" rx="1.5" fill="#2f6b53"/>
+    <path d="M49.5 27 V39" stroke="#fff" stroke-width="2"/>
+    <rect x="25" y="31" width="9" height="8" rx="1.2" fill="#e8b030"/>
+    <path d="M29.5 31 V39" stroke="#c23b3f" stroke-width="1.6"/>
+  </g>
+
+  <!-- 산타: 둥근 몸, 크고 폭신한 흰 수염, 털 장식 모자 -->
+  <g filter="url(#paper)">
+    <path d="M55 46 C55 30 61 25 69 25 C77 25 83 30 83 46 Z" fill="#c23b3f"/>
+    <path d="M80 31 Q88 25 90 19" stroke="#c23b3f" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+    <circle cx="90.5" cy="18" r="3.2" fill="#fff"/>
+  </g>
+  <g filter="url(#paper)">
+    <circle cx="69" cy="21" r="6.6" fill="#f6d2b8"/>
+    <path d="M58.5 23 Q56 31 60 35 Q62 41 69 41.5 Q76 41 78 35 Q82 31 79.5 23 Q74 28 69 27 Q64 28 58.5 23Z" fill="#fff"/>
+    <ellipse cx="65.8" cy="25.6" rx="3.6" ry="2" fill="#fff"/>
+    <ellipse cx="72.2" cy="25.6" rx="3.6" ry="2" fill="#fff"/>
+    <circle cx="69" cy="24.2" r="1.6" fill="#ef9f8c"/>
+  </g>
+  <circle cx="66.3" cy="20.6" r=".95" fill="#3a2a20"/>
+  <circle cx="71.7" cy="20.6" r=".95" fill="#3a2a20"/>
+  <circle cx="63.6" cy="23" r="1.3" fill="#f3a59a" opacity=".8"/>
+  <circle cx="74.4" cy="23" r="1.3" fill="#f3a59a" opacity=".8"/>
+  <g filter="url(#paper)">
+    <path d="M61 16 Q64 5 75 6 Q83 7 87 13 Q81 11 78 16 Z" fill="#c23b3f"/>
+    <rect x="59.5" y="14" width="20" height="5" rx="2.5" fill="#fff"/>
+    <circle cx="87.5" cy="13.5" r="2.8" fill="#fff"/>
+  </g>
+
+  <!-- 썰매 앞면: 사람 아래쪽을 가리는 둥근 빨간 썰매 -->
+  <g filter="url(#paper)">
+    <path d="M29 40 H97 Q104 40 106 31 Q107.5 25 112.5 26.5 Q111.5 36 105 46 Q100 53 90 53 H41 Q32 53 29 45 Z" fill="#c23b3f"/>
+    <path d="M31 41.6 H97" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="66" cy="47.5" r="2.6" fill="#e8b030"/>
+    <path d="M56 47.5 H61 M71 47.5 H76" stroke="#e8b030" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <!-- 썰매 날: 끝이 말린 금색 -->
+  <g filter="url(#paper)" fill="none" stroke="#c99a3b" stroke-width="2.6" stroke-linecap="round">
+    <path d="M26 61 H101 Q113 61 115 53 Q116 47.5 111 47.5"/>
+    <path d="M45 53 V61 M88 53 V61"/>
+  </g>
+
+  <!-- 고삐 -->
+  <path d="M108 33 Q128 42 150 38" stroke="#c99a3b" stroke-width="1.3" fill="none"/>
+
+  <!-- 루돌프: 둥근 종이 조각, 빨간 코 -->
+  <g stroke="#7a4d2e" stroke-width="2.6" stroke-linecap="round" fill="none" filter="url(#paper)">
+    <path d="M153 44 L144 51 M159 46 L153 55"/>
+    <path d="M175 45 L186 50 M170 46 L178 55"/>
+    <path d="M186 14 Q183 7 178 5 M183 9 Q186 5 186 2 M190 14 Q193 7 198 6 M193 9 Q192 5 194 2"/>
+  </g>
+  <g filter="url(#paper)">
+    <path d="M148 40 Q151 31 165 31.5 Q180 32 183 40 Q179 48.5 164 48.5 Q151 48.5 148 40Z" fill="#a8714a"/>
+    <path d="M153 43 Q164 48 178 43 Q172 47.5 164 47.5 Q157 47.5 153 43Z" fill="#c99169"/>
+    <path d="M146.5 37 Q141 34 143 31 Q147 33 149 36Z" fill="#fff"/>
+    <path d="M176 37 Q177 25 183.5 20 Q190 16.5 195 20.5 Q198.5 24.5 193 27.5 Q188 30 186 39 Z" fill="#b98058"/>
+    <ellipse cx="196" cy="24.5" rx="5" ry="3.4" fill="#c99169"/>
+    <path d="M184 19 Q180 15 177.5 16.5 Q180 20 183.5 21Z" fill="#8a5a3a"/>
+    <path d="M176.5 35 Q182 38.5 187 35.5" stroke="#c23b3f" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <circle cx="182" cy="38.3" r="1.9" fill="#e8b030"/>
+  </g>
+  <circle cx="200" cy="23.6" r="3.1" fill="#e0353b"/>
+  <circle cx="199.1" cy="22.7" r=".9" fill="#fff" opacity=".85"/>
+  <circle cx="189.4" cy="21" r="1.1" fill="#3a2a20"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300">
+  <!-- 종이 질감: 고운 결 + 가로로 늘어진 섬유 + 옅은 얼룩. 배경색 위에 겹쳐 쓴다 -->
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" stitchTiles="stitch"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 .35  0 0 0 0 .30  0 0 0 0 .22  0 0 0 1 0"/>
+    <feComponentTransfer><feFuncA type="table" tableValues="0 .22"/></feComponentTransfer>
+  </filter>
+  <filter id="fiber" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".008 .09" numOctaves="3" seed="3" stitchTiles="stitch"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 .45  0 0 0 0 .38  0 0 0 0 .28  0 0 0 1 0"/>
+    <feComponentTransfer><feFuncA type="table" tableValues="0 0 .14"/></feComponentTransfer>
+  </filter>
+  <filter id="mottle" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".012" numOctaves="2" seed="11" stitchTiles="stitch"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 .55  0 0 0 0 .47  0 0 0 0 .33  0 0 0 1 0"/>
+    <feComponentTransfer><feFuncA type="table" tableValues="0 .07"/></feComponentTransfer>
+  </filter>
+  <rect width="300" height="300" filter="url(#mottle)"/>
+  <rect width="300" height="300" filter="url(#fiber)"/>
+  <rect width="300" height="300" filter="url(#grain)"/>
+</svg>

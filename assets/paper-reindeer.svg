@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="140 0 64 58">
+  <!-- 종이로 오린 루돌프 한 마리: 썰매 줄에 여러 마리를 이어 붙인다 -->
+  <defs><filter id="p" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="1.4" stdDeviation="1" flood-color="#1c2b40" flood-opacity=".35"/></filter></defs>
+  <g filter="url(#p)">
+    <g stroke="#7a4d2e" stroke-width="2.8" stroke-linecap="round" fill="none">
+      <path d="M153 44 L144 51 M159 46 L153 55 M175 45 L186 50 M170 46 L178 55"/>
+      <path d="M186 14 Q183 7 178 5 M183 9 Q186 5 186 2 M190 14 Q193 7 198 6 M193 9 Q192 5 194 2"/>
+    </g>
+    <path d="M148 40 Q151 31 165 31.5 Q180 32 183 40 Q179 48.5 164 48.5 Q151 48.5 148 40Z" fill="#a8714a"/>
+    <path d="M153 43 Q164 48 178 43 Q172 47.5 164 47.5 Q157 47.5 153 43Z" fill="#c99169"/>
+    <path d="M146.5 37 Q141 34 143 31 Q147 33 149 36Z" fill="#fff"/>
+    <path d="M176 37 Q177 25 183.5 20 Q190 16.5 195 20.5 Q198.5 24.5 193 27.5 Q188 30 186 39 Z" fill="#b98058"/>
+    <ellipse cx="196" cy="24.5" rx="5" ry="3.4" fill="#c99169"/>
+    <path d="M184 19 Q180 15 177.5 16.5 Q180 20 183.5 21Z" fill="#8a5a3a"/>
+    <path d="M176.5 35 Q182 38.5 187 35.5" stroke="#c23b3f" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+    <circle cx="182" cy="38.3" r="1.9" fill="#e8b030"/>
+  </g>
+  <circle cx="200" cy="23.6" r="3.3" fill="#e0353b"/>
+  <circle cx="199.1" cy="22.7" r=".9" fill="#fff" opacity=".85"/>
+  <circle cx="189.4" cy="21" r="1.2" fill="#3a2a20"/>
+</svg>
